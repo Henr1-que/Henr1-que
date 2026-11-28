@@ -31,28 +31,4 @@ Aqui estão:
 
 ---
 
-### 📊 Estatísticas do GitHub
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Henr1-que&show_icons=true&theme=visual_studio_dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Henrique" />
-      </td>
-      <td>
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Henr1-que&layout=compact&theme=visual_studio_dark" alt="Linguagens mais usadas por Henrique" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br />
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Henr1-que&theme=visual_studio_dark" alt="Streak do GitHub de Henrique" />
-</p>
-
----
-
-
----
